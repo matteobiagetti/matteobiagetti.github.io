@@ -107,6 +107,9 @@ ninja.data = [{
           section: "News",},{id: "news-our-paper-topofisher-learning-topological-summary-statistics-by-maximizing-fisher-information-has-been-accepted-at-neurips-2026-come-see-our-poster-in-paris-on-thursday-10-december-17-30-19-30",
           title: 'Our paper “TopoFisher: Learning Topological Summary Statistics by Maximizing Fisher Information” has been...',
           description: "",
+          section: "News",},{id: "news-our-paper-a-differentiability-framework-for-zigzag-persistent-homology-via-linear-interpolation-has-been-accepted-at-iclr-2027",
+          title: 'Our paper “A differentiability framework for zigzag persistent homology via linear interpolation” has...',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',

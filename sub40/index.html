@@ -1363,7 +1363,7 @@ sitemap: false
             { d: "Fri", type: "Rest", work: "Rest (down week)", date: "2026-12-04" },
             { d: "Sun", type: "Long", work: "Long 65′, all easy", pace: "5:20–5:45/km", wucd: "", km: 11.7, min: 65, date: "2026-12-06" },
           ],
-          act: { km: 21.4, runs: 2 },
+          act: { km: 34.4, runs: 3, note: "long run on Mon 7 Dec" },
         },
         {
           n: 6,
@@ -1393,7 +1393,7 @@ sitemap: false
             { d: "Fri", type: "Rest", work: "Rest", date: "2026-12-11" },
             { d: "Sun", type: "Long", work: "Long 75′, all easy", pace: "5:20–5:45/km", wucd: "", km: 13.6, min: 75, date: "2026-12-13" },
           ],
-          act: { km: 51.7, runs: 4 },
+          act: { km: 38.6, runs: 3 },
         },
         {
           n: 7,
@@ -2676,11 +2676,11 @@ sitemap: false
         "From your Runalyze export up to 24 Dec 2026",
         `<ul>
           <li><b>Volume:</b> weeks 1–8 came to 307 km against 297 planned (to 24 Dec), on 30 runs instead of 34. In the full weeks you averaged 3.9 runs, the same as January–April 2026.</li>
-          <li><b>Quality:</b> 11 sessions planned, 11 done (on 22 December km reps instead of the tempo). What dropped out were three easy runs and the week 5 long run.</li>
+          <li><b>Quality:</b> 11 sessions planned, 11 done (on 22 December km reps instead of the tempo). What dropped out were four easy runs. Every long run was done, the week 5 one on the Monday.</li>
           <li><b>Faster than prescribed:</b> threshold at 4:06–4:13 (target 4:15–4:20), 400s at 3:27–3:30 (target 3:40–3:45), km reps at 3:53–3:57 (target 3:58–4:02).</li>
           <li><b>Easy pace is improving:</b> on the Padriciano loop, 5:28/km at HR 135 on 1 October became 5:14/km at HR 131 on 14 December. Part of that is the weather (21 °C against 8 °C). In April 2026 it was ~4:55 at HR 136, when you ran 41:44 for 10K.</li>
           <li><b>Estimate today:</b> 42–43′ for 10K. Sub-40 needs a level you haven't reached yet, so the 28 February tune-up is the real test of the goal.</li>
-          <li><b>Watch the jumps:</b> 21 km in week 5, then 52 km in week 6. The Achilles stopped you in early July after a similar pattern: 10 km, then 39, 42, 49 and 48.</li>
+          <li><b>Progression:</b> 36, 35, 42, 50, then 34 in the down week, 39 and 45 km. No step above 20%, and the down week was 31% lower. Before the Achilles stopped you in early July, the weeks were 10, 39, 42, 49 and 48 km.</li>
           <li><b>Strength is the gap:</b> 3 of 8 Wednesday sessions recorded, none after 25 November. Routine A therefore runs to 24 January before B starts.</li>
         </ul>`,
         false
@@ -2754,6 +2754,7 @@ sitemap: false
           "How the plan meets each constraint",
           `<ul>
             <li><b>4 runs a week from week 9:</b> Tue and Fri quality, Thu easy, Sun long, Wed gym. Monday and Saturday are rest. If the week gets tight, move Thursday's run to Monday rather than stacking three days in a row.</li>
+            <li><b>Long run on Monday:</b> fine when Sunday doesn't work, and it counts for the week before. Then do the gym on Tuesday and move Tuesday's session to Wednesday. Thursday's easy run is the one to drop if your legs are heavy.</li>
             <li><b>Same weekly km:</b> within about 2 km of the five-run plan, except weeks 25, 28 and 29 (3–5 km lower).</li>
             <li><b>+20% max per week:</b> largest step is +${maxUp.toFixed(0)}%. If you miss runs one week, don't add them to the next.</li>
             <li><b>−30% every 4th week:</b> weeks 13, 17 and 21 drop ${Math.round(Math.min(...downs))}%. Week 9 is the easy return after the cough. In race weeks 25 and 29 the race itself keeps the total higher.</li>

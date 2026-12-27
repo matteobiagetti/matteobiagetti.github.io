@@ -182,6 +182,13 @@ sitemap: false
         cursor: pointer;
         position: relative;
       }
+      .bar .ran {
+        position: absolute;
+        left: -1px;
+        right: -1px;
+        height: 2px;
+        background: var(--ink);
+      }
       .bar.down {
         background: #6e635a;
       }
@@ -1060,7 +1067,7 @@ sitemap: false
   </head>
   <body>
     <header>
-      <div class="kick">5 runs + 1 gym / week · sub-40 10K primary</div>
+      <div class="kick">4 runs + 1 gym / week · sub-40 10K primary</div>
       <h1>Road to <span class="u">Sub-40</span></h1>
       <div class="sub">
         10K under 40:00 · <span class="mono">Sun 25 Apr 2027</span><br />then 21K in 1:35 · <span class="mono">Sun 23 May</span> · with 3K &amp; 5K
@@ -1090,6 +1097,7 @@ sitemap: false
       <div class="legend">
         <span><i style="background: var(--orange)"></i>build</span><span><i style="background: #6e635a"></i>down week</span
         ><span><i style="background: var(--race)"></i>test / race</span>
+        <span><i style="background: var(--ink); height: 2px; vertical-align: 3px"></i>actually run</span>
       </div>
     </div>
 
@@ -1178,6 +1186,7 @@ sitemap: false
             { d: "Fri", type: "Easy", work: "Easy 34′ + 6×20″ strides", pace: "5:20–5:45/km", wucd: "", km: 7.7, min: 42, date: "2026-10-30" },
             { d: "Sun", type: "Long", work: "Long 60′, all easy", pace: "5:20–5:45/km", wucd: "", km: 10.8, min: 60, date: "2026-11-01" },
           ],
+          act: { km: 35.0, runs: 4 },
         },
         {
           n: 1,
@@ -1203,10 +1212,11 @@ sitemap: false
               date: "2026-11-03",
             },
             { d: "Wed", type: "Strength", work: "Strength A · 2 sets", tmpl: "A", min: 30, pace: "", wucd: "", date: "2026-11-04" },
-            { d: "Thu", type: "Easy", work: "Easy 25′ + 6×20″ strides", pace: "5:20–5:45/km", wucd: "", km: 6.0, min: 33, date: "2026-11-05" },
+            { d: "Thu", type: "Easy", work: "Easy 25′ + 6×20″ strides", pace: "5:20–5:45/km", wucd: "", km: 6, min: 33, date: "2026-11-05" },
             { d: "Fri", type: "Rest", work: "Rest (down week)", date: "2026-11-06" },
             { d: "Sun", type: "Long", work: "Long 60′, all easy", pace: "5:20–5:45/km", wucd: "", km: 10.8, min: 60, date: "2026-11-08" },
           ],
+          act: { km: 36.3, runs: 4 },
         },
         {
           n: 2,
@@ -1232,10 +1242,11 @@ sitemap: false
               date: "2026-11-10",
             },
             { d: "Wed", type: "Strength", work: "Strength A · 3 sets", tmpl: "A", min: 30, pace: "", wucd: "", date: "2026-11-11" },
-            { d: "Thu", type: "Easy", work: "Easy 30′ + 6×20″ strides", pace: "5:20–5:45/km", wucd: "", km: 7.0, min: 38, date: "2026-11-12" },
+            { d: "Thu", type: "Easy", work: "Easy 30′ + 6×20″ strides", pace: "5:20–5:45/km", wucd: "", km: 7, min: 38, date: "2026-11-12" },
             { d: "Fri", type: "Rest", work: "Rest", date: "2026-11-13" },
             { d: "Sun", type: "Long", work: "Long 70′, all easy", pace: "5:20–5:45/km", wucd: "", km: 12.7, min: 70, date: "2026-11-15" },
           ],
+          act: { km: 35.4, runs: 4 },
         },
         {
           n: 3,
@@ -1261,7 +1272,7 @@ sitemap: false
               date: "2026-11-17",
             },
             { d: "Wed", type: "Strength", work: "Strength A · 3 sets", tmpl: "A", min: 30, pace: "", wucd: "", date: "2026-11-18" },
-            { d: "Thu", type: "Easy", work: "Easy 25′ + 6×20″ strides", pace: "5:20–5:45/km", wucd: "", km: 6.0, min: 33, date: "2026-11-19" },
+            { d: "Thu", type: "Easy", work: "Easy 25′ + 6×20″ strides", pace: "5:20–5:45/km", wucd: "", km: 6, min: 33, date: "2026-11-19" },
             {
               d: "Fri",
               type: "Speed",
@@ -1274,6 +1285,7 @@ sitemap: false
             },
             { d: "Sun", type: "Long", work: "Long 65′, all easy", pace: "5:20–5:45/km", wucd: "", km: 11.7, min: 65, date: "2026-11-22" },
           ],
+          act: { km: 42.0, runs: 4 },
         },
         {
           n: 4,
@@ -1299,7 +1311,7 @@ sitemap: false
               date: "2026-11-24",
             },
             { d: "Wed", type: "Strength", work: "Strength A · 3 sets", tmpl: "A", min: 30, pace: "", wucd: "", date: "2026-11-25" },
-            { d: "Thu", type: "Easy", work: "Easy 30′ + 6×20″ strides", pace: "5:20–5:45/km", wucd: "", km: 7.0, min: 38, date: "2026-11-26" },
+            { d: "Thu", type: "Easy", work: "Easy 30′ + 6×20″ strides", pace: "5:20–5:45/km", wucd: "", km: 7, min: 38, date: "2026-11-26" },
             {
               d: "Fri",
               type: "VO2max",
@@ -1321,6 +1333,7 @@ sitemap: false
               date: "2026-11-29",
             },
           ],
+          act: { km: 49.7, runs: 5 },
         },
         {
           n: 5,
@@ -1331,7 +1344,7 @@ sitemap: false
           pname: "Rebuild",
           badge: "",
           focus: "DOWN WEEK (−30%). Four runs. Check the tendon trend over the last block before stepping up.",
-          km: 33.0,
+          km: 33,
           runs: 4,
           sessions: [
             { d: "Mon", type: "Easy", work: "Easy 30′", pace: "5:20–5:45/km", wucd: "", km: 5.5, min: 30, date: "2026-11-30" },
@@ -1346,10 +1359,11 @@ sitemap: false
               date: "2026-12-01",
             },
             { d: "Wed", type: "Strength", work: "Strength A · 2 sets", tmpl: "A", min: 30, pace: "", wucd: "", date: "2026-12-02" },
-            { d: "Thu", type: "Easy", work: "Easy 25′ + 6×20″ strides", pace: "5:20–5:45/km", wucd: "", km: 6.0, min: 33, date: "2026-12-03" },
+            { d: "Thu", type: "Easy", work: "Easy 25′ + 6×20″ strides", pace: "5:20–5:45/km", wucd: "", km: 6, min: 33, date: "2026-12-03" },
             { d: "Fri", type: "Rest", work: "Rest (down week)", date: "2026-12-04" },
             { d: "Sun", type: "Long", work: "Long 65′, all easy", pace: "5:20–5:45/km", wucd: "", km: 11.7, min: 65, date: "2026-12-06" },
           ],
+          act: { km: 21.4, runs: 2 },
         },
         {
           n: 6,
@@ -1375,10 +1389,11 @@ sitemap: false
               date: "2026-12-08",
             },
             { d: "Wed", type: "Strength", work: "Strength A · 3 sets", tmpl: "A", min: 30, pace: "", wucd: "", date: "2026-12-09" },
-            { d: "Thu", type: "Easy", work: "Easy 30′ + 6×20″ strides", pace: "5:20–5:45/km", wucd: "", km: 7.0, min: 38, date: "2026-12-10" },
+            { d: "Thu", type: "Easy", work: "Easy 30′ + 6×20″ strides", pace: "5:20–5:45/km", wucd: "", km: 7, min: 38, date: "2026-12-10" },
             { d: "Fri", type: "Rest", work: "Rest", date: "2026-12-11" },
             { d: "Sun", type: "Long", work: "Long 75′, all easy", pace: "5:20–5:45/km", wucd: "", km: 13.6, min: 75, date: "2026-12-13" },
           ],
+          act: { km: 51.7, runs: 4 },
         },
         {
           n: 7,
@@ -1421,11 +1436,12 @@ sitemap: false
               work: "Long 70′, last 15′ steady",
               pace: "5:20–5:45 → 4:50–5:00",
               wucd: "",
-              km: 13.0,
+              km: 13,
               min: 70,
               date: "2026-12-20",
             },
           ],
+          act: { km: 44.8, runs: 4 },
         },
         {
           n: 8,
@@ -1451,19 +1467,20 @@ sitemap: false
               date: "2026-12-22",
             },
             { d: "Wed", type: "Strength", work: "Strength A · 3 sets", tmpl: "A", min: 30, pace: "", wucd: "", date: "2026-12-23" },
-            { d: "Thu", type: "Easy", work: "Easy 30′ + 6×20″ strides", pace: "5:20–5:45/km", wucd: "", km: 7.0, min: 38, date: "2026-12-24" },
+            { d: "Thu", type: "Easy", work: "Easy 30′ + 6×20″ strides", pace: "5:20–5:45/km", wucd: "", km: 7, min: 38, date: "2026-12-24" },
             {
               d: "Fri",
               type: "VO2max",
               work: "6 × 1 km @ I, 2′ jog",
               pace: "3:58–4:02/km",
               wucd: "+15′ WU / 10′ CD",
-              km: 12.0,
+              km: 12,
               min: 59,
               date: "2026-12-25",
             },
             { d: "Sun", type: "Long", work: "Long 80′, all easy", pace: "5:20–5:45/km", wucd: "", km: 14.5, min: 80, date: "2026-12-27" },
           ],
+          act: { km: 26.2, runs: 3, note: "stopped after 24 Dec (cough)" },
         },
         {
           n: 9,
@@ -1472,35 +1489,44 @@ sitemap: false
           end: "2027-01-03",
           phase: 2,
           pname: "Aerobic power",
-          badge: "race",
-          focus: "DOWN WEEK + 5K BENCHMARK on Sunday. Expect ~20:00–20:20. Paces for January are set from this result.",
-          km: 32.6,
+          badge: "",
+          focus:
+            "EASY RETURN after the cough (this is also the down week). Easy running only, no fast work. If the cough is still chesty or your heart rate runs ~10 beats higher than usual, stop at 20′ or wait a day.",
+          km: 31.1,
           runs: 4,
           sessions: [
-            { d: "Mon", type: "Easy", work: "Easy 35′", pace: "5:20–5:45/km", wucd: "", km: 6.4, min: 35, date: "2026-12-28" },
             {
               d: "Tue",
-              type: "Threshold",
-              work: "4 × 5′ @ T, 90″ jog",
-              pace: "T 4:15–4:20/km",
-              wucd: "+15′ WU / 10′ CD",
-              km: 9.8,
-              min: 50,
+              type: "Easy",
+              work: "Restart: 30′ very easy (Mon 28 or Tue 29)",
+              pace: "5:15–5:40/km",
+              wucd: "",
+              km: 5.5,
+              min: 30,
               date: "2026-12-29",
             },
-            { d: "Wed", type: "Strength", work: "Strength B · 2 sets · first week of B", tmpl: "B", min: 30, pace: "", wucd: "", date: "2026-12-30" },
-            { d: "Thu", type: "Easy", work: "Easy 25′ + 6×20″ strides", pace: "5:20–5:45/km", wucd: "", km: 6.0, min: 33, date: "2026-12-31" },
-            { d: "Fri", type: "Rest", work: "Rest (New Year)", date: "2027-01-01" },
             {
-              d: "Sun",
-              type: "Test",
-              work: "5K time trial — even pace, full effort",
-              pace: "even, ~4:00/km",
-              wucd: "+15′ WU + 4 strides / 10′ CD",
-              km: 10.4,
-              min: 50,
-              date: "2027-01-03",
+              d: "Wed",
+              type: "Strength",
+              work: "Strength A · 2 sets · only once the cough has gone",
+              tmpl: "A",
+              min: 30,
+              pace: "",
+              wucd: "",
+              date: "2026-12-30",
             },
+            { d: "Thu", type: "Easy", work: "Easy 35′", pace: "5:15–5:40/km", wucd: "", km: 6.4, min: 35, date: "2026-12-31" },
+            {
+              d: "Fri",
+              type: "Easy",
+              work: "Easy 40′ + 4×20″ relaxed strides if breathing is clear",
+              pace: "5:15–5:40/km",
+              wucd: "",
+              km: 8.3,
+              min: 45,
+              date: "2027-01-01",
+            },
+            { d: "Sun", type: "Long", work: "Long 60′, all easy", pace: "5:15–5:40/km", wucd: "", km: 10.9, min: 60, date: "2027-01-03" },
           ],
         },
         {
@@ -1510,12 +1536,12 @@ sitemap: false
           end: "2027-01-10",
           phase: 2,
           pname: "Aerobic power",
-          badge: "",
-          focus: "Re-entry week (four runs). New T pace 4:10–4:15 if the 5K was ≤20:15.",
-          km: 38.7,
+          badge: "race",
+          focus:
+            "First quality session on Tuesday, then the 5K BENCHMARK on Sunday (moved from 3 Jan). Expect ~20:10–20:40. January paces are set from this result. Not recovered? Skip it and use the 3K on 29 Jan.",
+          km: 36.9,
           runs: 4,
           sessions: [
-            { d: "Mon", type: "Easy", work: "Easy 35′", pace: "5:15–5:40/km", wucd: "", km: 6.4, min: 35, date: "2027-01-04" },
             {
               d: "Tue",
               type: "Threshold",
@@ -1526,10 +1552,19 @@ sitemap: false
               min: 53,
               date: "2027-01-05",
             },
-            { d: "Wed", type: "Strength", work: "Strength B · 3 sets", tmpl: "B", min: 30, pace: "", wucd: "", date: "2027-01-06" },
-            { d: "Thu", type: "Easy", work: "Easy 30′ + 6×20″ strides", pace: "5:15–5:40/km", wucd: "", km: 7.0, min: 38, date: "2027-01-07" },
-            { d: "Fri", type: "Rest", work: "Rest", date: "2027-01-08" },
-            { d: "Sun", type: "Long", work: "Long 80′, all easy", pace: "5:15–5:40/km", wucd: "", km: 14.5, min: 80, date: "2027-01-10" },
+            { d: "Wed", type: "Strength", work: "Strength A · 3 sets", tmpl: "A", min: 30, pace: "", wucd: "", date: "2027-01-06" },
+            { d: "Thu", type: "Easy", work: "Easy 50′", pace: "5:15–5:40/km", wucd: "", km: 9.2, min: 50, date: "2027-01-07" },
+            { d: "Fri", type: "Easy", work: "Easy 30′ + 4×20″ strides", pace: "5:15–5:40/km", wucd: "", km: 6.5, min: 35, date: "2027-01-08" },
+            {
+              d: "Sun",
+              type: "Test",
+              work: "5K time trial — even pace, full effort",
+              pace: "even, ~4:04/km",
+              wucd: "+15′ WU + 4 strides / 10′ CD",
+              km: 10.4,
+              min: 51,
+              date: "2027-01-10",
+            },
           ],
         },
         {
@@ -1540,31 +1575,30 @@ sitemap: false
           phase: 2,
           pname: "Aerobic power",
           badge: "",
-          focus: "Continuous tempo; 400s at rep pace.",
-          km: 45.8,
-          runs: 5,
+          focus: "30′ of threshold in three blocks; 400s at rep pace. Hold 3:35–3:40 on the 400s, not faster.",
+          km: 44.2,
+          runs: 4,
           sessions: [
-            { d: "Mon", type: "Easy", work: "Easy 30′", pace: "5:15–5:40/km", wucd: "", km: 5.5, min: 30, date: "2027-01-11" },
             {
               d: "Tue",
               type: "Threshold",
-              work: "25′ continuous tempo @ T",
+              work: "3 × 10′ @ T, 2′ jog",
               pace: "T 4:10–4:15/km",
               wucd: "+15′ WU / 10′ CD",
-              km: 10.4,
-              min: 50,
+              km: 12.2,
+              min: 59,
               date: "2027-01-12",
             },
-            { d: "Wed", type: "Strength", work: "Strength B · 3 sets", tmpl: "B", min: 30, pace: "", wucd: "", date: "2027-01-13" },
-            { d: "Thu", type: "Easy", work: "Easy 25′ + 6×20″ strides", pace: "5:15–5:40/km", wucd: "", km: 6.1, min: 33, date: "2027-01-14" },
+            { d: "Wed", type: "Strength", work: "Strength A · 3 sets", tmpl: "A", min: 30, pace: "", wucd: "", date: "2027-01-13" },
+            { d: "Thu", type: "Easy", work: "Easy 40′", pace: "5:15–5:40/km", wucd: "", km: 7.3, min: 40, date: "2027-01-14" },
             {
               d: "Fri",
               type: "Speed",
               work: "8 × 400 m @ R, 90″ jog",
               pace: "3:35–3:40/km",
-              wucd: "+15′ WU / 10′ CD",
-              km: 9.3,
-              min: 47,
+              wucd: "+20′ WU / 10′ CD",
+              km: 10.2,
+              min: 52,
               date: "2027-01-15",
             },
             { d: "Sun", type: "Long", work: "Long 80′, all easy", pace: "5:15–5:40/km", wucd: "", km: 14.5, min: 80, date: "2027-01-17" },
@@ -1579,33 +1613,32 @@ sitemap: false
           pname: "Aerobic power",
           badge: "",
           focus: "Peak of block 3: 30′ at T in two blocks; 1200s at interval pace.",
-          km: 52.8,
-          runs: 5,
+          km: 51.3,
+          runs: 4,
           sessions: [
-            { d: "Mon", type: "Easy", work: "Easy 35′", pace: "5:15–5:40/km", wucd: "", km: 6.4, min: 35, date: "2027-01-18" },
             {
               d: "Tue",
               type: "Threshold",
               work: "2 × 15′ @ T, 2′ jog",
               pace: "T 4:10–4:15/km",
-              wucd: "+15′ WU / 10′ CD",
-              km: 11.9,
-              min: 57,
+              wucd: "+20′ WU / 10′ CD",
+              km: 12.8,
+              min: 62,
               date: "2027-01-19",
             },
-            { d: "Wed", type: "Strength", work: "Strength B · 3 sets", tmpl: "B", min: 30, pace: "", wucd: "", date: "2027-01-20" },
-            { d: "Thu", type: "Easy", work: "Easy 30′ + 6×20″ strides", pace: "5:15–5:40/km", wucd: "", km: 7.0, min: 38, date: "2027-01-21" },
+            { d: "Wed", type: "Strength", work: "Strength A · 3 sets", tmpl: "A", min: 30, pace: "", wucd: "", date: "2027-01-20" },
+            { d: "Thu", type: "Easy", work: "Easy 50′", pace: "5:15–5:40/km", wucd: "", km: 9.2, min: 50, date: "2027-01-21" },
             {
               d: "Fri",
               type: "VO2max",
               work: "5 × 1.2 km @ I, 2′30″ jog",
               pace: "3:53–3:57/km",
-              wucd: "+15′ WU / 10′ CD",
-              km: 12.0,
-              min: 59,
+              wucd: "+20′ WU / 10′ CD",
+              km: 12.9,
+              min: 64,
               date: "2027-01-22",
             },
-            { d: "Sun", type: "Long", work: "Long 85′, all easy", pace: "5:15–5:40/km", wucd: "", km: 15.5, min: 85, date: "2027-01-24" },
+            { d: "Sun", type: "Long", work: "Long 90′, all easy", pace: "5:15–5:40/km", wucd: "", km: 16.4, min: 90, date: "2027-01-24" },
           ],
         },
         {
@@ -1616,11 +1649,10 @@ sitemap: false
           phase: 2,
           pname: "Aerobic power",
           badge: "race",
-          focus: "DOWN WEEK + 3K TIME TRIAL on Friday (track if possible). Expect ~11:35–11:50. Monday off to keep the −30%.",
-          km: 35.1,
+          focus: "DOWN WEEK + 3K TIME TRIAL on Friday (track if possible). Expect ~11:35–11:50.",
+          km: 36.0,
           runs: 4,
           sessions: [
-            { d: "Mon", type: "Rest", work: "Rest (down week)", date: "2027-01-25" },
             {
               d: "Tue",
               type: "Threshold",
@@ -1631,8 +1663,8 @@ sitemap: false
               min: 47,
               date: "2027-01-26",
             },
-            { d: "Wed", type: "Strength", work: "Strength B · 2 sets", tmpl: "B", min: 30, pace: "", wucd: "", date: "2027-01-27" },
-            { d: "Thu", type: "Easy", work: "Easy 25′ + 4×20″ strides", pace: "5:15–5:40/km", wucd: "", km: 5.6, min: 30, date: "2027-01-28" },
+            { d: "Wed", type: "Strength", work: "Strength B · 2 sets · first week of B", tmpl: "B", min: 30, pace: "", wucd: "", date: "2027-01-27" },
+            { d: "Thu", type: "Easy", work: "Easy 30′ + 4×20″ strides", pace: "5:15–5:40/km", wucd: "", km: 6.5, min: 35, date: "2027-01-28" },
             {
               d: "Fri",
               type: "Test",
@@ -1654,11 +1686,10 @@ sitemap: false
           phase: 2,
           pname: "Aerobic power",
           badge: "",
-          focus: "Re-entry week (four runs). 30′ continuous at T; first steady finish on the long run of the year.",
-          km: 40.1,
+          focus: "One quality session: 30′ continuous at T. First steady finish of the year on the long run.",
+          km: 41.9,
           runs: 4,
           sessions: [
-            { d: "Mon", type: "Easy", work: "Easy 30′", pace: "5:15–5:40/km", wucd: "", km: 5.5, min: 30, date: "2027-02-01" },
             {
               d: "Tue",
               type: "Threshold",
@@ -1670,8 +1701,8 @@ sitemap: false
               date: "2027-02-02",
             },
             { d: "Wed", type: "Strength", work: "Strength B · 3 sets", tmpl: "B", min: 30, pace: "", wucd: "", date: "2027-02-03" },
-            { d: "Thu", type: "Easy", work: "Easy 30′ + 6×20″ strides", pace: "5:15–5:40/km", wucd: "", km: 7.0, min: 38, date: "2027-02-04" },
-            { d: "Fri", type: "Rest", work: "Rest", date: "2027-02-05" },
+            { d: "Thu", type: "Easy", work: "Easy 35′", pace: "5:15–5:40/km", wucd: "", km: 6.4, min: 35, date: "2027-02-04" },
+            { d: "Fri", type: "Easy", work: "Easy 35′ + 6×20″ strides", pace: "5:15–5:40/km", wucd: "", km: 7.9, min: 43, date: "2027-02-05" },
             {
               d: "Sun",
               type: "Long",
@@ -1692,34 +1723,33 @@ sitemap: false
           phase: 2,
           pname: "Aerobic power",
           badge: "",
-          focus: "T reps nudged toward 10K pace (4:05). 600s around 3K pace.",
-          km: 47.7,
-          runs: 5,
+          focus: "Longer reps nudged toward 10K pace (4:05); 600s around 3K pace.",
+          km: 47.1,
+          runs: 4,
           sessions: [
-            { d: "Mon", type: "Easy", work: "Easy 30′", pace: "5:15–5:40/km", wucd: "", km: 5.5, min: 30, date: "2027-02-08" },
             {
               d: "Tue",
               type: "Threshold",
               work: "3 × 2 km @ 4:05, 2′ jog",
               pace: "4:05/km",
-              wucd: "+15′ WU / 10′ CD",
-              km: 11.1,
-              min: 53,
+              wucd: "+20′ WU / 10′ CD",
+              km: 11.9,
+              min: 58,
               date: "2027-02-09",
             },
             { d: "Wed", type: "Strength", work: "Strength B · 3 sets", tmpl: "B", min: 30, pace: "", wucd: "", date: "2027-02-10" },
-            { d: "Thu", type: "Easy", work: "Easy 25′ + 6×20″ strides", pace: "5:15–5:40/km", wucd: "", km: 6.1, min: 33, date: "2027-02-11" },
+            { d: "Thu", type: "Easy", work: "Easy 45′", pace: "5:15–5:40/km", wucd: "", km: 8.3, min: 45, date: "2027-02-11" },
             {
               d: "Fri",
               type: "Speed",
               work: "7 × 600 m @ 3K pace, 2′ jog",
               pace: "3:45–3:48/km",
-              wucd: "+15′ WU / 10′ CD",
-              km: 10.5,
-              min: 53,
+              wucd: "+20′ WU / 10′ CD",
+              km: 11.4,
+              min: 58,
               date: "2027-02-12",
             },
-            { d: "Sun", type: "Long", work: "Long 80′, all easy", pace: "5:15–5:40/km", wucd: "", km: 14.5, min: 80, date: "2027-02-14" },
+            { d: "Sun", type: "Long", work: "Long 85′, all easy", pace: "5:15–5:40/km", wucd: "", km: 15.5, min: 85, date: "2027-02-14" },
           ],
         },
         {
@@ -1730,34 +1760,33 @@ sitemap: false
           phase: 2,
           pname: "Aerobic power",
           badge: "",
-          focus: "Peak of block 4. Progressive 6 km tempo; km repeats at 5K pace.",
-          km: 51.8,
-          runs: 5,
+          focus: "Peak of block 4: progressive 6 km tempo; km repeats at 5K pace.",
+          km: 51.2,
+          runs: 4,
           sessions: [
-            { d: "Mon", type: "Easy", work: "Easy 35′", pace: "5:15–5:40/km", wucd: "", km: 6.4, min: 35, date: "2027-02-15" },
             {
               d: "Tue",
               type: "Threshold",
               work: "6 km progressive: 2 km @ 4:12 → 2 km @ 4:07 → 2 km @ 4:02",
               pace: "4:12 → 4:02/km",
-              wucd: "+15′ WU / 10′ CD",
-              km: 10.4,
-              min: 50,
+              wucd: "+20′ WU / 15′ CD",
+              km: 12.2,
+              min: 60,
               date: "2027-02-16",
             },
             { d: "Wed", type: "Strength", work: "Strength B · 3 sets", tmpl: "B", min: 30, pace: "", wucd: "", date: "2027-02-17" },
-            { d: "Thu", type: "Easy", work: "Easy 30′ + 6×20″ strides", pace: "5:15–5:40/km", wucd: "", km: 7.0, min: 38, date: "2027-02-18" },
+            { d: "Thu", type: "Easy", work: "Easy 50′", pace: "5:15–5:40/km", wucd: "", km: 9.2, min: 50, date: "2027-02-18" },
             {
               d: "Fri",
               type: "VO2max",
               work: "6 × 1 km @ 5K pace, 90″ jog",
               pace: "3:53–3:57/km",
-              wucd: "+15′ WU / 10′ CD",
-              km: 11.6,
-              min: 56,
+              wucd: "+20′ WU / 10′ CD",
+              km: 12.5,
+              min: 61,
               date: "2027-02-19",
             },
-            { d: "Sun", type: "Long", work: "Long 90′, all easy", pace: "5:15–5:40/km", wucd: "", km: 16.4, min: 90, date: "2027-02-21" },
+            { d: "Sun", type: "Long", work: "Long 95′, all easy", pace: "5:15–5:40/km", wucd: "", km: 17.3, min: 95, date: "2027-02-21" },
           ],
         },
         {
@@ -1769,10 +1798,9 @@ sitemap: false
           pname: "10K-specific",
           badge: "race",
           focus: "DOWN WEEK + 10K TUNE-UP on Sunday: even 4:04–4:07, aim 40:45–41:15. This is the main checkpoint for April.",
-          km: 36.1,
+          km: 36.0,
           runs: 4,
           sessions: [
-            { d: "Mon", type: "Easy", work: "Easy 30′", pace: "5:10–5:35/km", wucd: "", km: 5.6, min: 30, date: "2027-02-22" },
             {
               d: "Tue",
               type: "Goal-pace",
@@ -1783,9 +1811,9 @@ sitemap: false
               min: 47,
               date: "2027-02-23",
             },
-            { d: "Wed", type: "Strength", work: "Strength C · 2 sets · first week of C", tmpl: "C", min: 30, pace: "", wucd: "", date: "2027-02-24" },
-            { d: "Thu", type: "Easy", work: "Easy 25′ + 4×20″ strides", pace: "5:10–5:35/km", wucd: "", km: 5.7, min: 30, date: "2027-02-25" },
-            { d: "Fri", type: "Rest", work: "Rest", date: "2027-02-26" },
+            { d: "Wed", type: "Strength", work: "Strength B · 2 sets", tmpl: "B", min: 30, pace: "", wucd: "", date: "2027-02-24" },
+            { d: "Thu", type: "Easy", work: "Easy 35′", pace: "5:10–5:35/km", wucd: "", km: 6.5, min: 35, date: "2027-02-25" },
+            { d: "Fri", type: "Easy", work: "Easy 20′ + 4×20″ strides", pace: "5:10–5:35/km", wucd: "", km: 4.7, min: 25, date: "2027-02-26" },
             {
               d: "Sun",
               type: "Race",
@@ -1806,14 +1834,13 @@ sitemap: false
           phase: 3,
           pname: "10K-specific",
           badge: "",
-          focus: "Re-entry after the 10K (four runs, Monday off). Easy Tuesday, then km repeats at 5K pace.",
-          km: 42.4,
+          focus: "Recover from the 10K: easy Tuesday, then km repeats at 5K pace on Friday.",
+          km: 42.8,
           runs: 4,
           sessions: [
-            { d: "Mon", type: "Rest", work: "Rest (day after race)", date: "2027-03-01" },
             { d: "Tue", type: "Easy", work: "Easy 45′ + 6×20″ strides", pace: "5:10–5:35/km", wucd: "", km: 9.9, min: 53, date: "2027-03-02" },
-            { d: "Wed", type: "Strength", work: "Strength C · 3 sets", tmpl: "C", min: 30, pace: "", wucd: "", date: "2027-03-03" },
-            { d: "Thu", type: "Easy", work: "Easy 30′ + 6×20″ strides", pace: "5:10–5:35/km", wucd: "", km: 7.1, min: 38, date: "2027-03-04" },
+            { d: "Wed", type: "Strength", work: "Strength B · 3 sets", tmpl: "B", min: 30, pace: "", wucd: "", date: "2027-03-03" },
+            { d: "Thu", type: "Easy", work: "Easy 40′", pace: "5:10–5:35/km", wucd: "", km: 7.5, min: 40, date: "2027-03-04" },
             {
               d: "Fri",
               type: "VO2max",
@@ -1836,22 +1863,21 @@ sitemap: false
           pname: "10K-specific",
           badge: "",
           focus: "Goal pace in 1.6 km blocks; rep-pace 400s in sets.",
-          km: 50.3,
-          runs: 5,
+          km: 49.7,
+          runs: 4,
           sessions: [
-            { d: "Mon", type: "Easy", work: "Easy 30′", pace: "5:10–5:35/km", wucd: "", km: 5.6, min: 30, date: "2027-03-08" },
             {
               d: "Tue",
               type: "Goal-pace",
               work: "4 × 1.6 km @ 10K goal pace, 2′ jog",
               pace: "3:58–4:00/km",
-              wucd: "+15′ WU / 10′ CD",
-              km: 11.8,
-              min: 57,
+              wucd: "+20′ WU / 10′ CD",
+              km: 12.7,
+              min: 62,
               date: "2027-03-09",
             },
-            { d: "Wed", type: "Strength", work: "Strength C · 3 sets", tmpl: "C", min: 30, pace: "", wucd: "", date: "2027-03-10" },
-            { d: "Thu", type: "Easy", work: "Easy 25′ + 6×20″ strides", pace: "5:10–5:35/km", wucd: "", km: 6.2, min: 33, date: "2027-03-11" },
+            { d: "Wed", type: "Strength", work: "Strength C · 3 sets · first week of C", tmpl: "C", min: 30, pace: "", wucd: "", date: "2027-03-10" },
+            { d: "Thu", type: "Easy", work: "Easy 45′", pace: "5:10–5:35/km", wucd: "", km: 8.4, min: 45, date: "2027-03-11" },
             {
               d: "Fri",
               type: "Speed",
@@ -1865,11 +1891,11 @@ sitemap: false
             {
               d: "Sun",
               type: "Long",
-              work: "Long 80′, last 15′ steady",
+              work: "Long 90′, last 15′ steady",
               pace: "5:10–5:35 → 4:40–4:50",
               wucd: "",
-              km: 15.1,
-              min: 80,
+              km: 17.0,
+              min: 90,
               date: "2027-03-14",
             },
           ],
@@ -1883,33 +1909,32 @@ sitemap: false
           pname: "10K-specific",
           badge: "",
           focus: "Peak week of the plan: 8 km at goal pace in two blocks; 800s at 3K pace.",
-          km: 53.9,
-          runs: 5,
+          km: 52.3,
+          runs: 4,
           sessions: [
-            { d: "Mon", type: "Easy", work: "Easy 35′", pace: "5:10–5:35/km", wucd: "", km: 6.5, min: 35, date: "2027-03-15" },
             {
               d: "Tue",
               type: "Goal-pace",
               work: "2 × 4 km @ 10K goal pace, 3′ jog",
               pace: "3:58–4:00/km",
-              wucd: "+15′ WU / 10′ CD",
-              km: 12.9,
-              min: 60,
+              wucd: "+20′ WU / 10′ CD",
+              km: 13.8,
+              min: 65,
               date: "2027-03-16",
             },
             { d: "Wed", type: "Strength", work: "Strength C · 3 sets", tmpl: "C", min: 30, pace: "", wucd: "", date: "2027-03-17" },
-            { d: "Thu", type: "Easy", work: "Easy 30′ + 6×20″ strides", pace: "5:10–5:35/km", wucd: "", km: 7.1, min: 38, date: "2027-03-18" },
+            { d: "Thu", type: "Easy", work: "Easy 50′", pace: "5:10–5:35/km", wucd: "", km: 9.3, min: 50, date: "2027-03-18" },
             {
               d: "Fri",
               type: "Speed",
               work: "6 × 800 m @ 3K pace, 2′ jog",
               pace: "3:43–3:46/km",
-              wucd: "+15′ WU / 10′ CD",
-              km: 10.8,
-              min: 53,
+              wucd: "+20′ WU / 10′ CD",
+              km: 11.7,
+              min: 58,
               date: "2027-03-19",
             },
-            { d: "Sun", type: "Long", work: "Long 90′, all easy", pace: "5:10–5:35/km", wucd: "", km: 16.6, min: 90, date: "2027-03-21" },
+            { d: "Sun", type: "Long", work: "Long 95′, all easy", pace: "5:10–5:35/km", wucd: "", km: 17.5, min: 95, date: "2027-03-21" },
           ],
         },
         {
@@ -1920,11 +1945,10 @@ sitemap: false
           phase: 3,
           pname: "10K-specific",
           badge: "race",
-          focus: "DOWN WEEK + 5K RACE on Sunday (Easter — if no race, run it as a solo TT Sat or Mon). Target sub-19:30.",
-          km: 37.8,
-          runs: 5,
+          focus: "DOWN WEEK + 5K RACE on Sunday (Easter: if no race, run it as a solo time trial Sat or Mon). Target sub-19:30.",
+          km: 36.7,
+          runs: 4,
           sessions: [
-            { d: "Mon", type: "Easy", work: "Easy 30′", pace: "5:10–5:35/km", wucd: "", km: 5.6, min: 30, date: "2027-03-22" },
             {
               d: "Tue",
               type: "Goal-pace",
@@ -1936,8 +1960,8 @@ sitemap: false
               date: "2027-03-23",
             },
             { d: "Wed", type: "Strength", work: "Strength C · 2 sets", tmpl: "C", min: 30, pace: "", wucd: "", date: "2027-03-24" },
-            { d: "Thu", type: "Easy", work: "Easy 25′ + 4×20″ strides", pace: "5:10–5:35/km", wucd: "", km: 5.7, min: 30, date: "2027-03-25" },
-            { d: "Fri", type: "Easy", work: "Easy 25′ + 4×20″ strides", pace: "5:10–5:35/km", wucd: "", km: 5.7, min: 30, date: "2027-03-26" },
+            { d: "Thu", type: "Easy", work: "Easy 50′", pace: "5:10–5:35/km", wucd: "", km: 9.3, min: 50, date: "2027-03-25" },
+            { d: "Fri", type: "Easy", work: "Easy 30′ + 4×20″ strides", pace: "5:10–5:35/km", wucd: "", km: 6.6, min: 35, date: "2027-03-26" },
             {
               d: "Sun",
               type: "Race",
@@ -1958,11 +1982,10 @@ sitemap: false
           phase: 3,
           pname: "10K-specific",
           badge: "",
-          focus: "Re-entry (four runs, Monday off after the 5K). Key session Friday: 6 km continuous at goal pace.",
-          km: 44.5,
+          focus: "Threshold on Tuesday; key session Friday: 6 km continuous at goal pace.",
+          km: 43.6,
           runs: 4,
           sessions: [
-            { d: "Mon", type: "Rest", work: "Rest (Pasquetta / day after race)", date: "2027-03-29" },
             {
               d: "Tue",
               type: "Threshold",
@@ -1985,7 +2008,7 @@ sitemap: false
               min: 49,
               date: "2027-04-02",
             },
-            { d: "Sun", type: "Long", work: "Long 85′, all easy", pace: "5:10–5:35/km", wucd: "", km: 15.6, min: 85, date: "2027-04-04" },
+            { d: "Sun", type: "Long", work: "Long 80′, all easy", pace: "5:10–5:35/km", wucd: "", km: 14.7, min: 80, date: "2027-04-04" },
           ],
         },
         {
@@ -1997,18 +2020,17 @@ sitemap: false
           pname: "10K-specific",
           badge: "race",
           focus: "Goal pace in 3 km blocks; 3K TIME TRIAL on Friday as the sharpener. Target 11:10–11:20.",
-          km: 45.3,
-          runs: 5,
+          km: 43.4,
+          runs: 4,
           sessions: [
-            { d: "Mon", type: "Easy", work: "Easy 30′", pace: "5:10–5:35/km", wucd: "", km: 5.6, min: 30, date: "2027-04-05" },
             {
               d: "Tue",
               type: "Goal-pace",
               work: "2 × 3 km @ 10K goal pace, 3′ jog",
               pace: "3:58–4:00/km",
-              wucd: "+15′ WU / 10′ CD",
-              km: 10.9,
-              min: 52,
+              wucd: "+20′ WU / 10′ CD",
+              km: 11.8,
+              min: 57,
               date: "2027-04-06",
             },
             {
@@ -2021,7 +2043,7 @@ sitemap: false
               wucd: "",
               date: "2027-04-07",
             },
-            { d: "Thu", type: "Easy", work: "Easy 25′ + 4×20″ strides", pace: "5:10–5:35/km", wucd: "", km: 5.7, min: 30, date: "2027-04-08" },
+            { d: "Thu", type: "Easy", work: "Easy 30′ + 4×20″ strides", pace: "5:10–5:35/km", wucd: "", km: 6.6, min: 35, date: "2027-04-08" },
             {
               d: "Fri",
               type: "Test",
@@ -2032,7 +2054,7 @@ sitemap: false
               min: 42,
               date: "2027-04-09",
             },
-            { d: "Sun", type: "Long", work: "Long 80′, all easy", pace: "5:10–5:35/km", wucd: "", km: 14.7, min: 80, date: "2027-04-11" },
+            { d: "Sun", type: "Long", work: "Long 90′, all easy", pace: "5:10–5:35/km", wucd: "", km: 16.6, min: 90, date: "2027-04-11" },
           ],
         },
         {
@@ -2044,10 +2066,9 @@ sitemap: false
           pname: "Race",
           badge: "",
           focus: "Taper begins: same intensity, less of it.",
-          km: 43.7,
-          runs: 5,
+          km: 41.7,
+          runs: 4,
           sessions: [
-            { d: "Mon", type: "Easy", work: "Easy 30′", pace: "5:10–5:35/km", wucd: "", km: 5.6, min: 30, date: "2027-04-12" },
             {
               d: "Tue",
               type: "Goal-pace",
@@ -2059,7 +2080,7 @@ sitemap: false
               date: "2027-04-13",
             },
             { d: "Wed", type: "Strength", work: "Strength M · 2 sets · light, no plyos", tmpl: "M", min: 30, pace: "", wucd: "", date: "2027-04-14" },
-            { d: "Thu", type: "Easy", work: "Easy 25′ + 4×20″ strides", pace: "5:10–5:35/km", wucd: "", km: 5.7, min: 30, date: "2027-04-15" },
+            { d: "Thu", type: "Easy", work: "Easy 45′", pace: "5:10–5:35/km", wucd: "", km: 8.4, min: 45, date: "2027-04-15" },
             {
               d: "Fri",
               type: "Speed",
@@ -2070,7 +2091,7 @@ sitemap: false
               min: 44,
               date: "2027-04-16",
             },
-            { d: "Sun", type: "Long", work: "Long 70′, all easy", pace: "5:10–5:35/km", wucd: "", km: 12.9, min: 70, date: "2027-04-18" },
+            { d: "Sun", type: "Long", work: "Long 75′, all easy", pace: "5:10–5:35/km", wucd: "", km: 13.8, min: 75, date: "2027-04-18" },
           ],
         },
         {
@@ -2081,11 +2102,11 @@ sitemap: false
           phase: 4,
           pname: "Race",
           badge: "race",
-          focus: "RACE WEEK. Open km 1–2 at 4:00–4:02, settle 3:58–4:00, push from km 7. Sub-40.",
-          km: 37.7,
-          runs: 5,
+          focus:
+            "RACE WEEK. Open km 1–2 at 4:00–4:02, settle 3:58–4:00, push from km 7. Sub-40. The 2027 Mujalonga (Muggia 10K) is listed for 23–25 April.",
+          km: 33.0,
+          runs: 4,
           sessions: [
-            { d: "Mon", type: "Easy", work: "Easy 30′", pace: "5:10–5:35/km", wucd: "", km: 5.6, min: 30, date: "2027-04-19" },
             {
               d: "Tue",
               type: "Goal-pace",
@@ -2106,7 +2127,7 @@ sitemap: false
               wucd: "",
               date: "2027-04-21",
             },
-            { d: "Thu", type: "Easy", work: "Easy 25′ + 4×20″ strides", pace: "5:10–5:35/km", wucd: "", km: 5.7, min: 30, date: "2027-04-22" },
+            { d: "Thu", type: "Easy", work: "Easy 30′ + 4×20″ strides", pace: "5:10–5:35/km", wucd: "", km: 6.6, min: 35, date: "2027-04-22" },
             { d: "Fri", type: "Easy", work: "Easy 20′ + 4×20″ strides", pace: "5:10–5:35/km", wucd: "", km: 4.7, min: 25, date: "2027-04-23" },
             {
               d: "Sun",
@@ -2128,14 +2149,13 @@ sitemap: false
           phase: 5,
           pname: "Half block",
           badge: "",
-          focus: "Recovery from the 10K, then straight into half-marathon work. Monday off.",
-          km: 39.7,
+          focus: "Recover from the 10K, then straight into half-marathon work.",
+          km: 38.8,
           runs: 4,
           sessions: [
-            { d: "Mon", type: "Rest", work: "Rest (day after race)", date: "2027-04-26" },
             { d: "Tue", type: "Easy", work: "Easy 40′ + 4×20″ strides", pace: "5:10–5:35/km", wucd: "", km: 8.5, min: 45, date: "2027-04-27" },
             { d: "Wed", type: "Strength", work: "Strength M · 2 sets", tmpl: "M", min: 30, pace: "", wucd: "", date: "2027-04-28" },
-            { d: "Thu", type: "Easy", work: "Easy 30′", pace: "5:10–5:35/km", wucd: "", km: 5.6, min: 30, date: "2027-04-29" },
+            { d: "Thu", type: "Easy", work: "Easy 35′", pace: "5:10–5:35/km", wucd: "", km: 6.5, min: 35, date: "2027-04-29" },
             {
               d: "Fri",
               type: "Threshold",
@@ -2146,7 +2166,7 @@ sitemap: false
               min: 53,
               date: "2027-04-30",
             },
-            { d: "Sun", type: "Long", work: "Long 80′, all easy", pace: "5:10–5:35/km", wucd: "", km: 14.7, min: 80, date: "2027-05-02" },
+            { d: "Sun", type: "Long", work: "Long 70′, all easy", pace: "5:10–5:35/km", wucd: "", km: 12.9, min: 70, date: "2027-05-02" },
           ],
         },
         {
@@ -2157,27 +2177,26 @@ sitemap: false
           phase: 5,
           pname: "Half block",
           badge: "",
-          focus: "First half-pace blocks; long run finishes at half pace.",
-          km: 45.8,
-          runs: 5,
+          focus: "First half-pace blocks; the long run finishes at half pace.",
+          km: 45.7,
+          runs: 4,
           sessions: [
-            { d: "Mon", type: "Easy", work: "Easy 25′", pace: "5:10–5:35/km", wucd: "", km: 4.7, min: 25, date: "2027-05-03" },
             {
               d: "Tue",
               type: "Half-pace",
               work: "2 × 3 km @ half pace, 3′ jog",
               pace: "4:28–4:30/km",
-              wucd: "+12′ WU / 8′ CD",
-              km: 10.0,
-              min: 50,
+              wucd: "+20′ WU / 10′ CD",
+              km: 11.8,
+              min: 60,
               date: "2027-05-04",
             },
             { d: "Wed", type: "Strength", work: "Strength M · 2 sets", tmpl: "M", min: 30, pace: "", wucd: "", date: "2027-05-05" },
-            { d: "Thu", type: "Easy", work: "Easy 30′", pace: "5:10–5:35/km", wucd: "", km: 5.6, min: 30, date: "2027-05-06" },
+            { d: "Thu", type: "Easy", work: "Easy 45′", pace: "5:10–5:35/km", wucd: "", km: 8.4, min: 45, date: "2027-05-06" },
             {
               d: "Fri",
               type: "VO2max",
-              work: "4 × 1 km @ 3:52–3:55, 90″ jog",
+              work: "4 × 1 km @ I, 90″ jog",
               pace: "3:52–3:55/km",
               wucd: "+15′ WU / 10′ CD",
               km: 9.1,
@@ -2187,7 +2206,7 @@ sitemap: false
             {
               d: "Sun",
               type: "Long",
-              work: "Long 85′: 65′ easy → 20′ @ half pace",
+              work: "Long 85′, last 20′ @ half pace",
               pace: "5:10–5:35 / 4:28–4:30",
               wucd: "",
               km: 16.4,
@@ -2205,22 +2224,21 @@ sitemap: false
           pname: "Half block",
           badge: "",
           focus: "Peak half week: 8 km at half pace inside the long run (~20 km). Friday stays easy.",
-          km: 54.4,
-          runs: 5,
+          km: 51.0,
+          runs: 4,
           sessions: [
-            { d: "Mon", type: "Easy", work: "Easy 35′", pace: "5:10–5:35/km", wucd: "", km: 6.5, min: 35, date: "2027-05-10" },
             {
               d: "Tue",
               type: "Threshold",
               work: "25′ continuous tempo @ T",
               pace: "T 4:05–4:08/km",
-              wucd: "+15′ WU / 10′ CD",
-              km: 10.5,
-              min: 50,
+              wucd: "+20′ WU / 10′ CD",
+              km: 11.4,
+              min: 55,
               date: "2027-05-11",
             },
             { d: "Wed", type: "Strength", work: "Strength M · 2 sets", tmpl: "M", min: 30, pace: "", wucd: "", date: "2027-05-12" },
-            { d: "Thu", type: "Easy", work: "Easy 30′ + 6×20″ strides", pace: "5:10–5:35/km", wucd: "", km: 7.1, min: 38, date: "2027-05-13" },
+            { d: "Thu", type: "Easy", work: "Easy 50′", pace: "5:10–5:35/km", wucd: "", km: 9.3, min: 50, date: "2027-05-13" },
             { d: "Fri", type: "Easy", work: "Easy 45′ + 8×20″ strides", pace: "5:10–5:35/km", wucd: "", km: 10.4, min: 56, date: "2027-05-14" },
             {
               d: "Sun",
@@ -2243,10 +2261,9 @@ sitemap: false
           pname: "Half block",
           badge: "race",
           focus: "HALF MARATHON WEEK. Start 4:28–4:30, hold to 15 km, then race it. 1:35 = 4:30/km.",
-          km: 48.9,
-          runs: 5,
+          km: 44.2,
+          runs: 4,
           sessions: [
-            { d: "Mon", type: "Easy", work: "Easy 30′", pace: "5:10–5:35/km", wucd: "", km: 5.6, min: 30, date: "2027-05-17" },
             {
               d: "Tue",
               type: "Half-pace",
@@ -2267,7 +2284,7 @@ sitemap: false
               wucd: "",
               date: "2027-05-19",
             },
-            { d: "Thu", type: "Easy", work: "Easy 25′ + 4×20″ strides", pace: "5:10–5:35/km", wucd: "", km: 5.7, min: 30, date: "2027-05-20" },
+            { d: "Thu", type: "Easy", work: "Easy 30′ + 4×20″ strides", pace: "5:10–5:35/km", wucd: "", km: 6.6, min: 35, date: "2027-05-20" },
             { d: "Fri", type: "Easy", work: "Easy 20′ + 4×20″ strides", pace: "5:10–5:35/km", wucd: "", km: 4.7, min: 25, date: "2027-05-21" },
             {
               d: "Sun",
@@ -2336,7 +2353,7 @@ sitemap: false
       const STR = {
         A: {
           name: "A · Foundation",
-          when: "Nov–Dec",
+          when: "Until 24 Jan",
           mins: "≈31′, down weeks ≈23′",
           watch: "Sub40 A Foundation · Sub40 A down wk",
           intro: "Tendon capacity first. Slow tempo; choose a load where the last 2 reps of each set are hard.",
@@ -2367,7 +2384,7 @@ sitemap: false
         },
         B: {
           name: "B · Strength",
-          when: "Jan–Feb",
+          when: "25 Jan – 7 Mar",
           mins: "≈31′, down weeks ≈23′",
           watch: "Sub40 B Strength · Sub40 B down wk",
           intro: "Heavier calf work, harder single-leg strength, first low pogo hops.",
@@ -2400,7 +2417,7 @@ sitemap: false
         },
         C: {
           name: "C · Power",
-          when: "Mar–Apr",
+          when: "8 Mar – 11 Apr",
           mins: "≈31′, down weeks ≈24′",
           watch: "Sub40 C Power · Sub40 C down wk",
           intro: "Keep the heavy calf work and turn strength into spring.",
@@ -2561,6 +2578,13 @@ sitemap: false
       }
 
       load();
+      if (!state._fourRuns) {
+        Object.keys(state).forEach((id) => {
+          if (parseInt(id) >= 9 && state[id]) delete state[id].date;
+        });
+        state._fourRuns = 1;
+        save();
+      }
 
       /* ---------- current week ---------- */
       let curWeek = PLAN[0].n;
@@ -2590,6 +2614,10 @@ sitemap: false
           b.className = "bar" + (w.down ? " down" : "") + (w.badge === "race" ? " race" : "") + (w.n === curWeek ? " now" : "");
           b.style.height = Math.max(4, (w.km / maxKm) * H) + "px";
           b.title = "W" + w.n + " · " + fmtShort(w.start) + " · ~" + Math.round(w.km) + " km";
+          if (w.act) {
+            b.title += " planned, " + w.act.km + " km run";
+            b.innerHTML = `<i class="ran" style="bottom:${(w.act.km / maxKm) * H - 1}px"></i>`;
+          }
           b.addEventListener("click", () => openWeek(w.n, true));
           bars.appendChild(b);
           const m = document.createElement("div");
@@ -2619,12 +2647,12 @@ sitemap: false
       // Checkpoints (derived from plan)
       (function checkpoints() {
         const notes = {
-          "2027-01-03": ["5K benchmark", "sets January paces", "20:00–20:20"],
+          "2027-01-10": ["5K benchmark", "moved from 3 Jan · sets the next paces", "20:10–20:40"],
           "2027-01-29": ["3K time trial", "track if you can", "11:35–11:50"],
           "2027-02-28": ["10K tune-up", "slower than 41:30 → April target becomes 40:00–40:30", "40:45–41:15"],
           "2027-03-28": ["5K race", "secondary goal", "sub-19:30"],
           "2027-04-09": ["3K time trial", "secondary goal + sharpener", "11:10–11:20"],
-          "2027-04-25": ["10K — GOAL RACE", "primary goal", "sub-40:00"],
+          "2027-04-25": ["10K — GOAL RACE", "primary goal · Mujalonga (Muggia 10K) is listed for 23–25 April 2027", "sub-40:00"],
           "2027-05-23": ["Half marathon", "sub-40 fitness is worth ~1:28–1:30; 1:35 has margin", "1:35:00"],
         };
         let html = "";
@@ -2645,14 +2673,15 @@ sitemap: false
       panel(
         "◎",
         "Where you are now",
-        "From your Runalyze export, 4 Aug – 28 Oct",
+        "From your Runalyze export up to 24 Dec 2026",
         `<ul>
-          <li><b>Comeback volume:</b> 5 → 35 km/week from early August to early October, then 24–30 km/week. This week ~40–42 km.</li>
-          <li><b>Corsa dei Castelli (18 Oct):</b> 43:45 (4:20/km), average HR 157, last km 4:07. Equivalent to VDOT ≈ 46.8 — probably not an all-out effort.</li>
-          <li><b>Workouts say more:</b> 4 × 6′ at 4:07–4:10, 6 × 800 m at 3:53–3:57, 5 × 1 km at 4:12–4:15 point to VDOT ≈ 48–49, i.e. a 42:30–43:00 10K today.</li>
-          <li><b>Gap to close:</b> sub-40 needs VDOT ≈ 52 (5K ≈ 19:15, 3K ≈ 11:10, half ≈ 1:28:30). That's +3–4 points in 25 weeks.</li>
-          <li><b>One correction:</b> your recent "threshold" reps at 4:05–4:10 are already the threshold pace of a sub-40 runner. The plan starts T at 4:15–4:20 and brings it down as the tests confirm — same stimulus, less strain on the tendon.</li>
-          <li><b>Half marathon:</b> 1:35 ≈ VDOT 48, roughly your level now. It needs the long runs, not more speed — which is why it sits at the end.</li>
+          <li><b>Volume:</b> weeks 1–8 came to 307 km against 297 planned (to 24 Dec), on 30 runs instead of 34. In the full weeks you averaged 3.9 runs, the same as January–April 2026.</li>
+          <li><b>Quality:</b> 11 sessions planned, 11 done (on 22 December km reps instead of the tempo). What dropped out were three easy runs and the week 5 long run.</li>
+          <li><b>Faster than prescribed:</b> threshold at 4:06–4:13 (target 4:15–4:20), 400s at 3:27–3:30 (target 3:40–3:45), km reps at 3:53–3:57 (target 3:58–4:02).</li>
+          <li><b>Easy pace is improving:</b> on the Padriciano loop, 5:28/km at HR 135 on 1 October became 5:14/km at HR 131 on 14 December. Part of that is the weather (21 °C against 8 °C). In April 2026 it was ~4:55 at HR 136, when you ran 41:44 for 10K.</li>
+          <li><b>Estimate today:</b> 42–43′ for 10K. Sub-40 needs a level you haven't reached yet, so the 28 February tune-up is the real test of the goal.</li>
+          <li><b>Watch the jumps:</b> 21 km in week 5, then 52 km in week 6. The Achilles stopped you in early July after a similar pattern: 10 km, then 39, 42, 49 and 48.</li>
+          <li><b>Strength is the gap:</b> 3 of 8 Wednesday sessions recorded, none after 25 November. Routine A therefore runs to 24 January before B starts.</li>
         </ul>`,
         false
       );
@@ -2674,7 +2703,7 @@ sitemap: false
           <tr><td>Rep (R)</td><td>3:40–3:45</td><td>3:35–3:40</td><td>3:30–3:35</td><td>—</td></tr>
           <tr><td>Strides</td><td colspan="4">20″ relaxed-fast (~3:20), flat ground, walk/jog back</td></tr>
         </table></div>
-        <p style="margin-top:10px">Easy means easy: your easy runs at 5:20–5:45 sit at HR ~128–135, which is right. On hilly routes run the long runs by effort, not pace.</p>`,
+        <p style="margin-top:10px">Easy means easy: your easy runs at 5:15–5:30 sit at HR ~125–135, which is right. On hilly routes run the long runs by effort, not pace. Keep the 400s and km reps inside the range: running them faster adds tendon load, not fitness you need yet.</p>`,
         false
       );
 
@@ -2713,26 +2742,22 @@ sitemap: false
 
       // Rules
       (function rules() {
-        let maxUp = 0,
-          minDown = 0;
-        const downs = [];
-        for (let i = 1; i < PLAN.length; i++) {
-          const d = (PLAN[i].km / PLAN[i - 1].km - 1) * 100;
-          if (d > maxUp) maxUp = d;
-          if (PLAN[i].down) downs.push(d);
-        }
-        const peak = Math.max(...PLAN.map((w) => w.km));
-        const longest = Math.max(...PLAN.flatMap((w) => w.sessions.filter((s) => s.type === "Long").map((s) => s.km)));
-        const regDowns = downs.slice(0, -2);
+        const W = PLAN.filter((w) => w.n >= 9);
+        const step = (w) => (w.km / PLAN.find((x) => x.n === w.n - 1).km - 1) * 100;
+        const maxUp = Math.max(...W.filter((w) => w.n >= 10).map(step));
+        const downs = W.filter((w) => w.down && [13, 17, 21].includes(w.n)).map((w) => -step(w));
+        const peak = Math.max(...W.map((w) => w.km));
+        const longest = Math.max(...W.flatMap((w) => w.sessions.filter((s) => s.type === "Long").map((s) => s.km)));
         panel(
           "✓",
           "Your rules & tendon checks",
           "How the plan meets each constraint",
           `<ul>
-            <li><b>+20% max per week:</b> largest step is +${maxUp.toFixed(0)}%. Applied strictly, including out of down weeks, so each block restarts a little below the previous peak — that's why the first week after each down week has four runs.</li>
-            <li><b>−30% every 4th week:</b> weeks 1, 5, 9, 13, 17, 21 drop ${Math.round(-Math.max(...regDowns))}–${Math.round(-Math.min(...regDowns))}%. Weeks 25 and 29 are race weeks: everything around the race is cut ~50%, but the race itself keeps the weekly total higher.</li>
-            <li><b>Max 5 runs:</b> 4–5 runs + Wednesday gym. Saturday is always rest.</li>
-            <li><b>Durations:</b> Tue/Fri ≤ 60′ including warm-up and cool-down · Mon/Thu under 40′ · Sunday long runs 60–100′.</li>
+            <li><b>4 runs a week from week 9:</b> Tue and Fri quality, Thu easy, Sun long, Wed gym. Monday and Saturday are rest. If the week gets tight, move Thursday's run to Monday rather than stacking three days in a row.</li>
+            <li><b>Same weekly km:</b> within about 2 km of the five-run plan, except weeks 25, 28 and 29 (3–5 km lower).</li>
+            <li><b>+20% max per week:</b> largest step is +${maxUp.toFixed(0)}%. If you miss runs one week, don't add them to the next.</li>
+            <li><b>−30% every 4th week:</b> weeks 13, 17 and 21 drop ${Math.round(Math.min(...downs))}%. Week 9 is the easy return after the cough. In race weeks 25 and 29 the race itself keeps the total higher.</li>
+            <li><b>Durations:</b> Tue/Fri up to 65′ with warm-up and cool-down · Thu 25–50′ · Sunday long runs 60–100′.</li>
             <li><b>Volume cap:</b> peak ${peak.toFixed(0)} km. Longest run ${longest.toFixed(0)} km (week 28, before the half).</li>
           </ul>
           <h4>Tendon rules</h4>
@@ -2742,7 +2767,7 @@ sitemap: false
             <li>Two worse mornings in a row → take the quality out of that week and check in with your physio.</li>
             <li>Calf work continues in down weeks (2 sets, same load) — it's the part that protects the tendon.</li>
             <li>Strides on flat ground. No steep uphill sprints in this plan: they load the Achilles more than flat speed does.</li>
-            <li>Pogo hops start in January only on a quiet tendon; ask your physio if unsure.</li>
+            <li>Pogo hops start with routine B in late January, only on a quiet tendon; ask your physio if unsure.</li>
           </ul>`,
           false
         );
@@ -2887,7 +2912,9 @@ sitemap: false
           <div class="wmeta">
             <div class="wdates">${dates} ${badges}</div>
             <div class="wfocus">${esc(w.focus)}</div>
-            <div class="pill-vol"><b>~${Math.round(w.km)} km</b> · ${w.runs} runs${w.sessions.some((s) => s.type === "Strength") ? " + gym" : ""}</div>
+            <div class="pill-vol"><b>~${Math.round(w.km)} km</b> · ${w.runs} runs${w.sessions.some((s) => s.type === "Strength") ? " + gym" : ""}${
+              w.act ? `<br />ran <b>${w.act.km} km</b> in ${w.act.runs} runs${w.act.note ? " · " + w.act.note : ""}` : ""
+            }</div>
             <div class="wprog" id="wprog-${w.n}"></div>
           </div><div class="chev">›</div>
         </div><div class="body">${w.sessions.map((s, i) => sessHTML(w, s, i)).join("")}</div>`;
